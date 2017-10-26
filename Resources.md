@@ -29,15 +29,3 @@ With [Learning JavaScript Design Patterns](http://addyosmani.com/resources/essen
 With the award-winning book [Agile Software Development: Principles, Patterns, and Practices](http://www.amazon.com/gp/product/0131857258?keywords=Agile%20Principles%2C%20Patterns%2C%20and%20Practices%20in%20C%23&qid=1445809496&ref_=sr_1_1&sr=8-1), Robert C. Martin helped bring Agile principles to tens of thousands of Java and C++ programmers. Now .NET programmers have a definitive guide to agile methods with this completely updated volume from Robert C. Martin and Micah Martin, _Agile Principles, Patterns, and Practices in C#_.
 
 <br><br>
-
------------------------------
-
-<img src="images/book-head-first-c-sharp.jpg" width="150" align="left" />
-
-[Head First C#](http://www.amazon.com/Head-First-C-Jennifer-Greene/dp/1449343503/ref=sr_1_1?ie=UTF8&qid=1445781011&sr=8-1&keywords=C%23+Head+First) is a complete learning experience for learning how to program with C#, XAML, the .NET Framework, and Visual Studio. Fun and highly visual, this introduction to C# is designed to keep you engaged and entertained from first page to last. Updated for Windows 8.1 and Visual Studio 2013, and includes projects for all previous versions of Windows (included in the book, no additional downloading or printing required).
-
------------------------------
-
-<img src="images/book-c-sharp-in-depth.jpg" width="150" align="left" />
-
-[C# in Depth, Third Edition](http://www.amazon.com/C-Depth-3rd-Jon-Skeet/dp/161729134X/ref=sr_1_1?ie=UTF8&qid=1445781179&sr=8-1&keywords=manning+C%23) updates the best-selling second edition to cover the new features of C# 5, including the challenges of writing maintainable asynchronous code. It preserves the uniquely insightful look into the tricky areas and dusty corners of C# that only expert Jon Skeet can provide.
