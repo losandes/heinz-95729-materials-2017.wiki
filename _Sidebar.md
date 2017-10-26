@@ -2,7 +2,7 @@
 
 * [Course Overview](Course-Overview)
 * [Team Project](Team-Project)
-* [Discussion Policies](Discussion-Board-Participation-Policy)
+* [Discussion Policies](Discussion-Board-Policy)
 * [Books / Resources](Resources)
 
 ## Week 1
