@@ -19,7 +19,6 @@
 * [Reading :: User Stories](Reading-%3A%3A-User-Stories)
 * [Reading :: A Simple Guide to Git](Reading-%3A%3A-A-Simple-Guide-to-Git)
 * [Reading :: Github Hello World](Reading-%3A%3A-Github-Hello-World)
-* [Provisioning Your Development Environment](Provisioning-Your-Development-Environment)
 
 ### Exercises
 
