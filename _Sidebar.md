@@ -23,5 +23,5 @@
 ### Exercises
 
 * [(JS) Exercise :: Writing JavaScript Functions](Exercise-%3A%3A-Writing-JavaScript-Functions)
-* [(JS) Exercise :: Writing JavaScript Modules Using IIFFEs](Exercise-%3A%3A-Writing-JavaScript-Modules-Using-IIFEs.md)
+* [(JS) Exercise :: Writing JavaScript Modules Using IIFFEs](Exercise-%3A%3A-Writing-JavaScript-Modules-Using-IIFEs)
 * [(JS) Exercise :: Avoiding Parameter Mutation](Exercise-%3A%3A-Avoiding-Parameter-Mutation.md)
