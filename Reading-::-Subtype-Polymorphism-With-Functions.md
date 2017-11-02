@@ -25,6 +25,7 @@ Notice that we create an object called self, and that we cast the `product` argu
 > Question: Why do you think we cast the product to self, instead of just returning the product if it passes the blueprint check?
 
 ```JavaScript
+// Product.js
 module.exports.name = 'Product';
 module.exports.dependencies = ['Blueprint', 'ObjectID', 'exceptions'];
 module.exports.factory = function (Blueprint, ObjectID, exceptions) {
@@ -159,6 +160,7 @@ blueprint = new Blueprint({
 ```
 
 ```JavaScript
+// Book.js
 module.exports.name = 'Book';
 module.exports.dependencies = ['Blueprint', 'Product', 'exceptions'];
 module.exports.factory = function (Blueprint, Product, exceptions) {
