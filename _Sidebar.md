@@ -46,5 +46,5 @@
 
 * [(JS) Exercise :: Writing JavaScript Modules using Hilary](Exercise-%3A%3A-Writing-JavaScript-Modules-using-Hilary)
 * [(JS) Exercise :: Writing Blueprints](Exercise-%3A%3A-Writing-Blueprints)
-* [(JS) Exercise :: Promise Execution](Exercise-%3A%3Promise-Execution)
+* [(JS) Exercise :: Promise Execution](Exercise-%3A%3A-Promise-Execution)
 * [(JS) Exercise :: Getting Familiar with MongoDB](Exercise-%3A%3A-Getting-Familiar-With-MongoDB)
