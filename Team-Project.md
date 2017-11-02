@@ -9,7 +9,7 @@ Test your code
 Present your solution to the class
 Submit peer evaluations
 
-## The Ask
+## The Ask (example)
 Our book store has no shopping cart! We need a way for people to buy books, and we also want to persist a person’s cart beyond the current session.
 
 ## Deliverables

@@ -25,3 +25,26 @@
 * [(JS) Exercise :: Writing JavaScript Functions](Exercise-%3A%3A-Writing-JavaScript-Functions)
 * [(JS) Exercise :: Writing JavaScript Modules Using IIFFEs](Exercise-%3A%3A-Writing-JavaScript-Modules-Using-IIFEs)
 * [(JS) Exercise :: Avoiding Parameter Mutation](Exercise-%3A%3A-Avoiding-Parameter-Mutation)
+
+## Week 2
+### Overview and Lectures
+
+* [Week 2](Week-2)
+* [Lecture :: No-SQL Design Patterns](Lecture-%3A%3A-NoSQL-Design-Patterns)
+* [Lecture :: Design Patterns](Lecture-%3A%3A-Design-Patterns)
+
+
+### Assignments
+
+* [Reading :: Single Page Web Applications Chapter 2](Reading-%3A%3A-Single-Page-Web-Applications-Chapter-2)
+* [(JS) Reading :: Subtype Polymorphism With Functions](Reading-%3A%3A-Subtype-Polymorphism-With-Functions)
+* [(JS) Reading :: Arithmetic Operators in JavaScript](Reading-%3A%3A-Arithmetic-Operators-in-JavaScript)
+* [Reading :: Model-View-Controller](Reading-%3A%3A-Model-View-Controller)
+* [Provision a MongoDB](Provision-a-MongoDB)
+
+### Exercises
+
+* [(JS) Exercise :: Writing JavaScript Modules using Hilary](Exercise-%3A%3A-Writing-JavaScript-Modules-using-Hilary)
+* [(JS) Exercise :: Writing Blueprints](Exercise-%3A%3A-Writing-Blueprints)
+* [(JS) Exercise :: Promise Execution](Exercise-%3A%3Promise-Execution)
+* [(JS) Exercise :: Getting Familiar with MongoDB](Exercise-%3A%3A-Getting-Familiar-With-MongoDB)
