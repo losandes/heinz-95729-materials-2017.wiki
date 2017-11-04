@@ -48,3 +48,24 @@
 * [(JS) Exercise :: Writing Blueprints](Exercise-%3A%3A-Writing-Blueprints)
 * [(JS) Exercise :: Promise Execution](Exercise-%3A%3A-Promise-Execution)
 * [(JS) Exercise :: Getting Familiar with MongoDB](Exercise-%3A%3A-Getting-Familiar-With-MongoDB)
+
+## Week 3
+### Overview and Lectures
+
+* [Week 3](Week-3)
+* Lecture :: To Be Announced
+* [Lecture :: SOLID Programming](Lecture-%3A%3A-SOLID-Programming)
+
+### Assignments
+
+* [Readings :: API Modality](Reading-%3A%3A-API-Modality)
+* [Readings :: SOLID Programming](Reading-%3A%3A-SOLID-Programming)
+
+### Exercises
+
+* [Exercise :: Freezing and Sealing Objects](Exercise-%3A%3A-Freezing-and-Sealing-Objects)
+* [Exercise :: Open/Closed Principle](Exercise-%3A%3A-Open-Closed-Principle)
+* [Exercise :: LSP With Objects](Exercise-%3A%3A-LSP-With-Objects)
+* [Exercise :: Single Responsibility & Dependency Injection](Exercise-%3A%3A-Single-Responsibility-and-Dependency-Injection)
+* [Exercise :: Poor Man's DI](Exercise-%3A%3A-Poor-Man%27s-DI)
+* [Exercise :: Inversion of Control Containers](Exercise-%3A%3A-Inversion-of-Control-Containers)
