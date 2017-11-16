@@ -9,8 +9,25 @@ Test your code
 Present your solution to the class
 Submit peer evaluations
 
-## The Ask (example)
-Our book store has no shopping cart! We need a way for people to buy books, and we also want to persist a person’s cart beyond the current session.
+## The Ask (examples)
+
+### APIs, Web UX, and Integration
+
+* Our book store has no shopping cart! We need a way for people to buy books, and we also want to persist a person’s cart beyond the current session. Add shopping cart functionality to the app.
+* We have no way to checkout, and make purchases. Integrate with [Stripe](https://stripe.com/docs/api#intro) to facilitate checkout.
+* We have not way for user's to see their previous orders. Add order history to the app.
+
+### CUI In the App
+
+* Refactor the search bar in the application to support an interactive conversational user interface (CUI). Add the ability to put books in a shopping cart, and to navigate the site, using Natural Language Processing (NLP).
+
+### CUI In the Terminal
+
+* Using the [data that was open-sourced by Instacart](https://tech.instacart.com/3-million-instacart-orders-open-sourced-d40d29ead6f2), prepare the data so it can be used in a CUI. A working app should let me add and remove items from a shopping cart. It should also let me check the prices of items, and pseudo-checkout to make a purchase (psuedo meaning Stripe integration with the terminal is not necessary).
+
+### Machine Learning
+
+* Using the [data that was open-sourced by Instacart](https://tech.instacart.com/3-million-instacart-orders-open-sourced-d40d29ead6f2), prepare the data so it can be used to suggest, or upsell other products based on what a person is putting into their carts. Suggested algorithms are Apriorit and FP-Growth.
 
 ## Deliverables
 
