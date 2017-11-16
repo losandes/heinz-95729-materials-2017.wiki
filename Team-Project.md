@@ -15,7 +15,7 @@ Submit peer evaluations
 
 * Our book store has no shopping cart! We need a way for people to buy books, and we also want to persist a person’s cart beyond the current session. Add shopping cart functionality to the app.
 * We have no way to checkout, and make purchases. Integrate with [Stripe](https://stripe.com/docs/api#intro) to facilitate checkout.
-* We have not way for user's to see their previous orders. Add order history to the app.
+* We have no way for user's to see their previous orders. Add order history to the app.
 
 ### CUI In the App
 
@@ -27,7 +27,7 @@ Submit peer evaluations
 
 ### Machine Learning
 
-* Using the [data that was open-sourced by Instacart](https://tech.instacart.com/3-million-instacart-orders-open-sourced-d40d29ead6f2), prepare the data so it can be used to suggest, or upsell other products based on what a person is putting into their carts. Suggested algorithms are Apriorit and FP-Growth.
+* Using the [data that was open-sourced by Instacart](https://tech.instacart.com/3-million-instacart-orders-open-sourced-d40d29ead6f2), prepare the data so it can be used to suggest, or upsell other products based on what a person is putting into their carts. Suggested algorithms are Apriori and FP-Growth.
 
 ## Deliverables
 
