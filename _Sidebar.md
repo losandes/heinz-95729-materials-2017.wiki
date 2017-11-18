@@ -78,11 +78,11 @@
 
 ### Assignments
 
-* [Reading :: Using Story Points For Estimation](Reading-::-Using-Story-Points-For-Estimation)
-* [Reading :: A Successful Git Branching Model](Reading-::-A-Successful-Git-Branching-Model)
-* [Reading :: The 10 Commandments of Good Source Control](Reading-::-The-10-Commandments-of-Good-Source-Control)
-* [Homework :: User Stories](Homework-::-User-Stories)
-* [Homework :: Planning Poker Cards](Homework-::-Planning-Poker-Cards)
+* [Reading :: Using Story Points For Estimation](Reading-%3A%3A-Using-Story-Points-For-Estimation)
+* [Reading :: A Successful Git Branching Model](Reading-%3A%3A-A-Successful-Git-Branching-Model)
+* [Reading :: The 10 Commandments of Good Source Control](Reading-%3A%3A-The-10-Commandments-of-Good-Source-Control)
+* [Homework :: User Stories](Homework-%3A%3A-User-Stories)
+* [Homework :: Planning Poker Cards](Homework-%3A%3A-Planning-Poker-Cards)
 
 ## Week 5
 ### Overview and Lectures
