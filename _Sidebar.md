@@ -53,8 +53,8 @@
 ### Overview and Lectures
 
 * [Week 3](Week-3)
-* Lecture :: To Be Announced
 * [Lecture :: SOLID Programming](Lecture-%3A%3A-SOLID-Programming)
+* Lecture :: Conversational UIs
 
 ### Assignments
 
@@ -69,3 +69,35 @@
 * [Exercise :: Single Responsibility & Dependency Injection](Exercise-%3A%3A-Single-Responsibility-and-Dependency-Injection)
 * [Exercise :: Poor Man's DI](Exercise-%3A%3A-Poor-Man%27s-DI)
 * [Exercise :: Inversion of Control Containers](Exercise-%3A%3A-Inversion-of-Control-Containers)
+
+## Week 4
+### Overview and Lectures
+
+* Lecture :: Data Science in E-Commerce
+* Lab :: Project Kickoff
+
+### Assignments
+
+* [Reading :: Using Story Points For Estimation](Reading-::-Using-Story-Points-For-Estimation)
+* [Reading :: A Successful Git Branching Model](Reading-::-A-Successful-Git-Branching-Model)
+* [Reading :: The 10 Commandments of Good Source Control](Reading-::-The-10-Commandments-of-Good-Source-Control)
+* [Homework :: User Stories](Homework-::-User-Stories)
+* [Homework :: Planning Poker Cards](Homework-::-Planning-Poker-Cards)
+
+## Week 5
+### Overview and Lectures
+
+* Lab :: Planning Poker & Design
+* No Class Thursday
+
+## Week 6
+### Overview and Lectures
+
+* Lab :: Team Project
+* Lab :: Team Project
+
+## Week 7
+### Overview and Lectures
+
+* Lab :: Team Project
+* Project Presentations
