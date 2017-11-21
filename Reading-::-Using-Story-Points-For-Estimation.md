@@ -64,7 +64,7 @@ What does it mean, for a task to be pervasive?
 > /per-vey-siv/
 > spreading widely throughout an area; or simply spread throughout
 >
-> -- https://www.google.com/search?client=safari&rls=en&q=define:pervasive&ie=UTF-8&oe=UTF-8
+> -- [google](https://www.google.com/search?client=safari&rls=en&q=define:pervasive&ie=UTF-8&oe=UTF-8)
 
 Changes to, or new code that requires other code or systems to be refactored _is_ pervasive. Changes to, or new code that _doesn't_ require other code or systems to be refactored, is _not_ pervasive.
 
