@@ -89,8 +89,8 @@ The following tables describe the criteria that will be used to grade the team p
 ### Peer Reviews
 | Points | Criteria for Peer Reviews |
 |:-------|:--------------------------|
-| 10 | :small_orange_diamond: The team member led aspects of the project, :small_orange_diamond: The team member participated in each stage of the project, :small_orange_diamond: The team member worked well with others on the team, :small_orange_diamond: The team member followed the agreed upon workflow"
+| 10 | :small_orange_diamond: The team member led aspects of the project, :small_orange_diamond: The team member participated in each stage of the project, :small_orange_diamond: The team member worked well with others on the team, :small_orange_diamond: The team member followed the agreed upon workflow
 | 9 | :small_orange_diamond: The team member participated in each stage of the project, :small_orange_diamond: The team member worked well with others on the team, :small_orange_diamond: The team member followed the agreed upon workflow |
-| 7 | :small_orange_diamond: The team member did not participated in each stage of the project, :small_orange_diamond: The team member worked well with others on the team, :small_orange_diamond: The team member struggled with the workflow |
-| 4 | :small_orange_diamond: The team member did not participated in each stage of the project, :small_orange_diamond: The team member did not work well with others on the team, :small_orange_diamond: The team member struggled with or did not participate in the workflow |
+| 7 | :small_orange_diamond: The team member did not participate in each stage of the project, :small_orange_diamond: The team member worked well with others on the team, :small_orange_diamond: The team member struggled with the workflow |
+| 4 | :small_orange_diamond: The team member did not participate in each stage of the project, :small_orange_diamond: The team member did not work well with others on the team, :small_orange_diamond: The team member struggled with or did not participate in the workflow |
 | 0 | The team member did not participate in the project |
